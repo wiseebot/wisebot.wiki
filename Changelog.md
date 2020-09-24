@@ -1,5 +1,27 @@
 # WiseBOT - Wiki
 
+## v1.1 Changelog
+
+- Új warn embed
+
+Régi :
+
+> ![](https://i.imgur.com/SL63cFd.png)
+
+Új : 
+
+> ![](https://i.imgur.com/NHjEyYj.png)
+
+- Új útmutató üzenet
+
+Régi : 
+
+> ![](https://i.imgur.com/zddaFKH.png)
+
+Új : 
+
+> ![](https://i.imgur.com/YQ2CMQA.png)
+
 ## v1.0 Changelog
 
 - Változó **BOT** státusz
