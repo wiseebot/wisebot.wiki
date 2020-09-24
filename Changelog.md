@@ -22,6 +22,8 @@ Régi :
 
 > ![](https://i.imgur.com/YQ2CMQA.png)
 
+***
+
 ## v1.0 Changelog
 
 - Változó **BOT** státusz
