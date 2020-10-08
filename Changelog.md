@@ -1,5 +1,17 @@
 # WiseBOT - Wiki
 
+## v1.1.2 Changelog
+
+- Hatalmas hibák kijavítva
+
+- Teljesítmény javulás
+
+- Szint rendszer kivéve, teljesen új szint rendszer készül
+
+### Üdvözlések rendszer
+
+- **$setwelcome** paranccsal betudod állítani a szerveredre az üdvözlések üzenetet, hogy hova küldje
+
 ## v1.1.1 Changelog
 
 - Hatalmas hibák kijavítva
