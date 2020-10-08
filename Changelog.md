@@ -12,6 +12,8 @@
 
 - **$setwelcome** paranccsal betudod állítani a szerveredre az üdvözlések üzenetet, hogy hova küldje
 
+***
+
 ## v1.1.1 Changelog
 
 - Hatalmas hibák kijavítva
@@ -19,6 +21,8 @@
 - Teljesítmény javulás
 
 - [Hannah's Server](https://discord.gg/U6SZMmX) szerveren a VIP rang változtatjaa színét 10 másodpercenként
+
+***
 
 ## v1.1 Changelog
 
